@@ -52,7 +52,7 @@ sequenceDiagram
 ## 🚀 Setup Instructions
 
 ### 1. Prerequisites
-- **Argolis Account** (for DNS and internal testing).
+- **DNS Setup** (for DNS and internal testing).
 - **Google Cloud SDK (gcloud)**.
 - **uv** Python package manager.
 - **Microsoft Azure/Entra Account** (with permission to register apps).
@@ -93,8 +93,8 @@ sequenceDiagram
    cd ..
    ```
 
-### 4. Argolis DNS Setup
-1. Follow **go/argolis-dns** to create a DNS zone.
+### 4. GCP DNS Setup
+1. Create a DNS zone.
 2. Generate an external IP:
    ```bash
    cd ingress/setup-scripts
